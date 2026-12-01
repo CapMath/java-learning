@@ -1,0 +1,10 @@
+*.class
+target/
+build/
+out/
+.gradle/
+.idea/
+*.iml
+.vscode/
+.env
+*.log
