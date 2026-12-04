@@ -13,6 +13,10 @@ public class MultiplicationTable {
     }
 
     public static void main(String[] args) {
-        System.out.println(Arrays.deepToString(multiplicationTable(5)));
+        System.out.println(
+            Arrays.deepToString(
+                multiplicationTable(Integer.parseInt(args[0]))
+            )
+        );
     }
 }
