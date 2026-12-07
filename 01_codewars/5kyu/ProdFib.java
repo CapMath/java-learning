@@ -1,21 +1,21 @@
-public class ProdFib {
-	public static long productFib(long prod) {
-		int[] fib = new int[3];
-		fib[0] = 0;
-		fib[1] = 1;
-		fib[2] = 1;
+import java.util.Arrays;
 
-		for (int i = 0; i < 5; i++) {
-			//int next = fib[1] + fib[2];
-			fib[0] = fib[1];
-			fib[1] = fib[2];
-			fib[2] = fib[0] + fib[1];
+public class ProdFib {
+	public static long[] productFib(long prod) {
+		long a = 0L;
+		long b = 1L;
+		long sum = 1L;
+
+		while (a * b < prod) {
+			a = b;
+			b = sum;
+			sum = a + b;
 		}
 
-		return 5;
+		return new long[]{a, b, a * b == prod ? 1 : 0};
    	}
 
 	public static void main(String[] args){
-		System.out.println(productFib(5));
+		System.out.println(Arrays.toString(productFib(Integer.parseInt(args[0]))));
 	}
 }
